@@ -231,7 +231,7 @@ export default function App() {
     setError('');
 
     if (!esCorreoCorporativo(email)) {
-      setError('Solo se permite el acceso con correos @escolabalmes.com o @alumne.escolabalmes.com.');
+      setError('Acceso denegado.');
       return;
     }
 
