@@ -326,7 +326,6 @@ export default function App() {
     return (
       <div style={{ maxWidth: 400, margin: '60px auto', fontFamily: 'sans-serif' }}>
         <h2>Portal Centralizado de Colegios</h2>
-        <p style={{ color: '#555' }}>Acceso restringido a cuentas corporativas (@escolabalmes.com)</p>
         <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <input
             type="email"
