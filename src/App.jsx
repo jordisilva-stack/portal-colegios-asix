@@ -60,7 +60,7 @@ export default function App() {
   const iniciarFlujoSesion = (sessionData) => {
     const correoUsuario = sessionData?.user?.email;
     if (correoUsuario && !esCorreoCorporativo(correoUsuario)) {
-      setError('Acceso denegado: solo se permiten cuentas corporativas (@escolabalmes.com o @alumne.escolabalmes.com).');
+      setError('Acceso denegado');
       return;
     }
 
